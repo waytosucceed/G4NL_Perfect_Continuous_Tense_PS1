@@ -1,0 +1,227 @@
+{
+  "heading": "Perfect Continuous Tense",
+  "topics": [
+    {
+      "heading": "Perfect Continuous Tense",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Identify the tense:<br> I have been practising piano every day.",
+    "options": [
+      { "text": "Present perfect continuous" },
+      { "text": "Past perfect continuous" },
+      { "text": "Future perfect continuous" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Identify the tense:<br> Before the match began, the players had been warming up for an hour.",
+    "options": [
+      { "text": "Present perfect continuous" },
+      { "text": "Past perfect continuous" },
+      { "text": "Future perfect continuous" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Identify the tense:<br> By tomorrow, she will have been travelling for two days straight.",
+    "options": [
+      { "text": "Present perfect continuous" },
+      { "text": "Past perfect continuous" },
+      { "text": "Future perfect continuous" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Identify the tense:<br> He has been waiting for his friend since 5 p.m.",
+    "options": [
+      { "text": "Present perfect continuous" },
+      { "text": "Past perfect continuous" },
+      { "text": "Future perfect continuous" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Identify the tense:<br> By next month, they will have been studying English for a year.",
+    "options": [
+      { "text": "Present perfect continuous" },
+      { "text": "Past perfect continuous" },
+      { "text": "Future perfect continuous" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Identify the tense: <br>The children had been laughing until the teacher entered.",
+    "options": [
+      { "text": "Present perfect continuous" },
+      { "text": "Past perfect continuous" },
+      { "text": "Future perfect continuous" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Identify the tense:<br> I have been drawing pictures since morning.",
+    "options": [
+      { "text": "Present perfect continuous" },
+      { "text": "Past perfect continuous" },
+      { "text": "Future perfect continuous" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Identify the tense:<br> Before lunch, I had been working on my homework.",
+    "options": [
+      { "text": "Present perfect continuous" },
+      { "text": "Past perfect continuous" },
+      { "text": "Future perfect continuous" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Identify the tense:<br> He has been building a treehouse with his friends.",
+    "options": [
+      { "text": "Present perfect continuous" },
+      { "text": "Past perfect continuous" },
+      { "text": "Future perfect continuous" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Identify the tense:<br> By next year, she will have been dancing professionally for five years.",
+    "options": [
+      { "text": "Present perfect continuous" },
+      { "text": "Past perfect continuous" },
+      { "text": "Future perfect continuous" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "By next year, she ________ (teach) here for ten years.",
+    "options": [
+      { "text": "has been teaching" },
+      { "text": "will have been teaching" },
+      { "text": "will been teaching" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "We ________ (live) in this city since 2015.",
+    "options": [
+      { "text": "have been living" },
+      { "text": "had been living" },
+      { "text": "will have lived" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "I ________ (read) the book before dinner.",
+    "options": [
+      { "text": "had been reading" },
+      { "text": "have been reading" },
+      { "text": "will be reading" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "By next month, they ________ (travel) for a week.",
+    "options": [
+      { "text": "have been travelling" },
+      { "text": "will have been travelling" },
+      { "text": "had been travelling" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "She ________ (cry) for an hour, and now her eyes are red.",
+    "options": [
+      { "text": "will have been crying" },
+      { "text": "have been crying" },
+      { "text": "has been crying" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": "The sentence “She has been reading for two hours” is in the present perfect continuous tense.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "“He had been playing football before it rained” means the playing happened after it rained.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "The future perfect continuous tense uses “will have been” before the -ing form of the verb.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "“I have been sleeping” shows an action that started in the past and is continuing now.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "“They had been studying since morning” is in the future perfect continuous tense.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "Which sentence correctly uses the word “passion”?",
+    "options": [
+      { "text": "His passion for painting makes him practise every day." },
+      { "text": "He lost his passion in the park yesterday." },
+      { "text": "She has a passion for eating vegetables only." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "question": "What does the word “compete” mean?",
+    "options": [
+      { "text": "To play for fun only" },
+      { "text": "To try to be more successful than others" },
+      { "text": "To help others win a race" }
+    ],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
